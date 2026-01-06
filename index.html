@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Frostique - Artisanal Ice Cream</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+</head>
+<body>
+    <div class="cursor"></div>
+    <div class="cursor-follower"></div>
+
+    <nav class="navbar">
+        <div class="nav-brand">Frostique</div>
+        <div class="nav-links">
+            <a href="#flavors">Our Flavors</a>
+            <a href="#about">About Us</a>
+            <a href="#locations">Locations</a>
+            <a href="#contact">Contact</a>
+        </div>
+        <button class="order-btn">Order Now</button>
+    </nav>
+
+    <section id="hero">
+        <div class="hero-content">
+            <img src="Malai-collage-banner-1.jpg" alt="photo">
+            <h1 class="animate-text">Indulge in Pure Bliss</h1>
+            <p class="subtitle">Handcrafted ice cream made with love and imagination</p>
+        </div>
+        <div class="floating-scoops">
+            <div class="scoop scoop-1"></div>
+            <div class="scoop scoop-2"></div>
+            <div class="scoop scoop-3"></div>
+        </div>
+    </section>
+
+    <section id="flavors">
+        <h2 data-aos="fade-up">Signature Flavors</h2>
+        <div class="flavor-grid">
+            <div class="flavor-card" data-aos="fade-up">
+                <div class="flavor-image">
+                    <img src="7a7251816226351f70248e84267ceb77.jpg" alt="Vanilla Lavender">
+                </div>
+                <h3>Vanilla Lavender</h3>
+                <p>French vanilla infused with organic lavender</p>
+                <span class="price">Rs.249</span>
+            </div>
+            <div class="flavor-card" data-aos="fade-up" data-aos-delay="100">
+                <div class="flavor-image">
+                    <img src="d893dc3aae7f6aa6121a1c4f93e4ffd5.jpg" alt="Dark Chocolate">
+                </div>
+                <h3>Dark Chocolate Truffle</h3>
+                <p>Belgian dark chocolate with chocolate truffle pieces</p>
+                <span class="price">Rs.279</span>
+            </div>
+            <div class="flavor-card" data-aos="fade-up" data-aos-delay="200">
+                <div class="flavor-image">
+                    <img src="8a00a0e95ec9d08bb2733ec25973d017.jpg" alt="Strawberry">
+                </div>
+                <h3>Wild Strawberry</h3>
+                <p>Fresh wild strawberries in creamy perfection</p>
+                <span class="price">Rs.299</span>
+            </div>
+        </div>
+    </section>
+
+    <section id="about">
+        <div class="about-content">
+            <div class="about-text" data-aos="fade-right">
+                <h2>Our Story</h2>
+                <p>Founded in 2020, Frostique was born from a passion for creating extraordinary ice cream experiences. We source the finest ingredients from around the world and combine them with innovative techniques to create unforgettable flavors.</p>
+            </div>
+            <div class="about-image" data-aos="fade-left">
+                <img src="3f64c11641b646d5525754da3bd5a4d5.jpg" alt="Making Ice Cream" width="435px">
+            </div>
+        </div>
+    </section>
+
+    <section id="special-offers" class="parallax">
+        <div class="offer-content" data-aos="zoom-in">
+            <h2>Summer Special</h2>
+            <p>Buy any 2 scoops and get 1 free!</p>
+            <button class="offer-btn">Claim Offer</button>
+        </div>
+    </section>
+
+    <section id="locations">
+        <h2 data-aos="fade-up">Find Us Here</h2>
+        <div class="locations-grid">
+            <div class="location-card" data-aos="fade-up">
+                <i class="fas fa-store"></i>
+                <h3>Downtown</h3>
+                <p>123 Ice Cream Ave<br>Open 11AM - 10PM</p>
+            </div>
+            <div class="location-card" data-aos="fade-up" data-aos-delay="100">
+                <i class="fas fa-store"></i>
+                <h3>Beachfront</h3>
+                <p>456 Beach Road<br>Open 10AM - 11PM</p>
+            </div>
+            <div class="location-card" data-aos="fade-up" data-aos-delay="200">
+                <i class="fas fa-store"></i>
+                <h3>Mall Location</h3>
+                <p>789 Shopping Center<br>Open 10AM - 9PM</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact">
+        <div class="contact-container">
+            <div class="contact-form" data-aos="fade-right">
+                <h2>Get in Touch</h2>
+                <form>
+                    <input type="text" placeholder="Name" required>
+                    <input type="email" placeholder="Email" required>
+                    <textarea placeholder="Message" required></textarea>
+                    <button type="submit">Send Message</button>
+                </form>
+            </div>
+            <div class="contact-info" data-aos="fade-left">
+                <h3>Contact Information</h3>
+                <p><i class="fas fa-phone"></i> (555) 123-4567</p>
+                <p><i class="fas fa-envelope"></i> hello@frostique.com</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-brand">
+                <h3>Frostique</h3>
+                <p>Artisanal Ice Cream</p>
+            </div>
+            <div class="footer-links">
+                <h4>Quick Links</h4>
+                <a href="#flavors">Flavors</a>
+                <a href="#about">About</a>
+                <a href="#locations">Locations</a>
+                <a href="#contact">Contact</a>
+            </div>
+            <div class="footer-hours">
+                <h4>Hours</h4>
+                <p>Mon-Thu: 11AM - 10PM</p>
+                <p>Fri-Sat: 11AM - 11PM</p>
+                <p>Sun: 12PM - 9PM</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 Frostique. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="script.js"></script>
+</body>
+</html> 
